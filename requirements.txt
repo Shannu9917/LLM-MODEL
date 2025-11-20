@@ -1,3 +1,38 @@
+# Core
 streamlit
-google-generativeai
+requests
 python-dotenv
+
+# AI Models
+transformers
+torch
+sentence-transformers
+textblob
+
+# Chatbot Providers
+google-generativeai
+openai
+
+gTTS
+reportlab
+
+# Database
+pymongo
+sqlalchemy
+psycopg2-binary
+
+# Security
+passlib[bcrypt]
+pyjwt
+
+# Scheduler
+dnspython
+apscheduler
+
+# Visualization
+plotly
+matplotlib
+
+# Optional extras
+numpy
+pandas
